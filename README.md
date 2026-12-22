@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ovadss-banner.png" width="100%"
+  <img src="assets/OvaDSS.png" width="100%"
        alt="OvaDSS Clinical Decision Support System">
 </p>
 
