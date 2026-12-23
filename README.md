@@ -230,11 +230,7 @@ We acknowledge the MMOTU dataset contributors and the developers of the open-sou
 ## Citation
 
 If this project is used in a publication or other academic work, please cite the associated manuscript using its final publication details. Add the DOI or publication link here once it is available.
-
 ## License
 
-A license has not yet been specified. Please add a `LICENSE` file once the project owners have decided how the code may be used and distributed.
-"""
-out = Path("/mnt/data/README_human_style.md")
-out.write_text(readme, encoding="utf-8")
-print(f"Created: {out} ({out.stat().st_size:,} bytes)")
+This project is licensed under the Apache License 2.0.
+See the [LICENSE](LICENSE) file for details.
